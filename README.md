@@ -1,6 +1,9 @@
 # Spore Mod: Totally Not A Cheater
 Allows enabling or disabling achievements, as well as optionally preventing cheats from disabling achievements and granting the Joker badge.
 
+
+<img width="624" height="116" alt="mod_download_buttons_mockup" src="https://github.com/user-attachments/assets/bcdde67b-e0ba-4fd7-ae70-21f4404ddaf3" />
+
 ## Installation Instructions
 Download the .sporemod file from [Releases](https://github.com/Kade-N/Spore-TotallyNotACheater/releases) and install it using the Spore ModAPI Easy Installer, part of the [Spore ModAPI Launcher Kit](https://launcherkit.sporecommunity.com/).
 
